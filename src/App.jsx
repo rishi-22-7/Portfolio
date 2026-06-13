@@ -371,7 +371,7 @@ export default function App() {
             <Layers size={18} />
           </a>
           <a 
-            href="https://drive.google.com/file/d/1ZxnlAGMp5PR72zHkZYcqg8Cw_B6q2Puz/view?usp=sharing" 
+            href="https://drive.google.com/file/d/1kWrQW0vzuGjek0AcIJXBcSoM7COJQpuE/view?usp=sharing" 
             target="_blank" 
             rel="noreferrer"
             className="text-[10px] border border-cyan-400/40 hover:border-cyan-400 hover:bg-cyan-500/10 px-2 py-1 rounded text-cyan-400 flex items-center gap-1 transition-all"
@@ -428,7 +428,7 @@ export default function App() {
                 <span className="px-3 py-1 bg-slate-950 border border-slate-800 rounded text-xs text-slate-300 flex items-center gap-1.5 hover:border-cyan-400 transition-colors"><Cpu size={12} className="text-cyan-400"/> MongoDB</span>
                 
                 <a 
-                  href="https://drive.google.com/file/d/1ZxnlAGMp5PR72zHkZYcqg8Cw_B6q2Puz/view?usp=sharing"
+                  href="https://drive.google.com/file/d/1kWrQW0vzuGjek0AcIJXBcSoM7COJQpuE/view?usp=sharing"
                   target="_blank" 
                   rel="noreferrer"
                   className="ml-auto px-4 py-1.5 bg-cyan-500/10 border border-cyan-400/50 hover:bg-cyan-500/20 hover:border-cyan-400 rounded text-xs text-cyan-400 flex items-center gap-2 transition-all font-sans font-bold"
@@ -873,7 +873,7 @@ export default function App() {
 
               <div className="pt-6">
                 <a 
-                  href="https://drive.google.com/file/d/1ZxnlAGMp5PR72zHkZYcqg8Cw_B6q2Puz/view?usp=sharing"
+                  href="https://drive.google.com/file/d/1kWrQW0vzuGjek0AcIJXBcSoM7COJQpuE/view?usp=sharing"
                   target="_blank" 
                   rel="noreferrer"
                   className="w-full text-center block px-4 py-2 bg-cyan-500/10 border border-cyan-400/60 hover:bg-cyan-500/25 hover:border-cyan-400 rounded text-xs text-cyan-400 font-bold transition-all"
