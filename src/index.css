@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Space Grotesk", system-ui, -apple-system, sans-serif;
+  --font-mono: "Fira Code", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Live HUD Animations configuration */
+  --animate-grid-drift: grid-drift 30s linear infinite;
+  --animate-scanline: scanline 8s linear infinite;
+
+  @keyframes grid-drift {
+    from {
+      background-position: 0 0;
+    }
+    to {
+      background-position: 1.5rem 1.5rem;
+    }
+  }
+
+  @keyframes scanline {
+    0% {
+      top: -100px;
+    }
+    100% {
+      top: 100%;
+    }
+  }
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #030712;
+  }
+
+  /* Neat custom scrollbar for dashboard container and terminal */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  
+  ::-webkit-scrollbar-track {
+    background: #030712;
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    background: #1e293b;
+    border-radius: 3px;
+  }
+  
+  ::-webkit-scrollbar-thumb:hover {
+    background: #06b6d4;
+  }
+}
